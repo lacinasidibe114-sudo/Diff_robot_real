@@ -1,4 +1,19 @@
-# Diff Robot Real
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:070A10,55:0B2A33,100:0FB5A0&text=Diff%20Robot%20Real&fontColor=E8F3F1&fontSize=46&fontAlignY=36&desc=Robot%20diff%C3%A9rentiel%20%C2%B7%20de%20Gazebo%20au%20robot%20r%C3%A9el&descAlignY=57&descSize=17&animation=fadeIn" alt="Diff Robot Real : Robot différentiel · de Gazebo au robot réel" width="100%" />
+
+<p>
+  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble" />
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ 17" />
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/ros2__control-hardware-0F766E?style=flat-square" alt="ros2_control hardware" />
+  <img src="https://img.shields.io/badge/Arduino-firmware-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino firmware" />
+  <img src="https://img.shields.io/badge/Gazebo-Fortress-F58113?style=flat-square" alt="Gazebo Fortress" />
+</p>
+
+<p><b><a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · <a href="https://github.com/lacinasidibe114-sudo">Tous mes projets</a></b></p>
+
+</div>
 
 > **Workspace ROS 2 pour un robot mobile différentiel : simulation Gazebo et pilotage matériel réel**
 
@@ -1052,3 +1067,13 @@ Pour contribuer :
 
 - **Mainteneur :** Lacina Sidibe
 - **Dépôt :** [lacinasidibe114-sudo/Diff_robot_real](https://github.com/lacinasidibe114-sudo/Diff_robot_real)
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0FB5A0,45:0B2A33,100:070A10" width="100%" alt="" />
+
+<sub><b>Lacina Sidibé</b> · Élève-ingénieur Robotique &amp; IA · <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · en recherche de PFE 2027</sub>
+
+</div>
